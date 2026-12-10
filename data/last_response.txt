@@ -1,1 +1,1 @@
-{"response": {"status": "error","release": "1052.1","url": "WebServicesBG","serverTime": "2026-12-09T15:39:28","apiMethod": "SalesInvoiceList","description": "Error nr: 1 #noDocumentsFound - No documents were found matching search criteria!; \r\n"}}
+{"response": {"status": "error","release": "1052.1","url": "WebServicesBG","serverTime": "2026-12-10T06:34:24","apiMethod": "SalesInvoiceList","description": "Error nr: 1 #noDocumentsFound - No documents were found matching search criteria!; \r\n"}}
